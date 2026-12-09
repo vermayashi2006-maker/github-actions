@@ -9,5 +9,5 @@ jobs:
     bye-job:
         runs-on: ubuntu-latest
         steps:
-            - name:"bye"
-              run: echo"bye bye"
+            - name: "bye"
+              run: echo "bye bye"
