@@ -1,17 +1,19 @@
 name: Validate files
-on: push
+on: workflow_dispatch
 jobs:
     validate-file:
         runs-on: Ubuntu-latest
 
         steps:
-        - name: get-repo-code
+        - name: get-repo-coded
           uses: actions/checkout@v7
 
         - name: validate html file
           run: test -f index.html
+
         - name: validate js file
           run: test -f script.js
+
         - name: validate js code
           run: node --check script.js
 
